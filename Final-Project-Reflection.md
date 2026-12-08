@@ -2,7 +2,6 @@
 
 **Name:** Nathan Manriquez Palos
 **Project title:** The Coca-Cola Boxer
-**GitHub repo URL:** ___________________________
 **Skills combined:** 3D Modeling/Printing + Laser Engraving
 
 ---
@@ -15,35 +14,22 @@ My project is a custom figurine of a Coca-Cola bottle boxer. He stands in a ring
 
 ## 2. Skill Integration
 
-*In 3–4 sentences: Which skills or technologies from the course did you combine, and why those two? What made combining them interesting or challenging?*
+I combined 3 skills I learned from this course: 3D Modeling, 3D Printing, and Laser Engraving. I chose these as they are the skills I am the most familiar and comfortable with. As well, I have them in my own residence. What made it challenging was trying to figure out how to make it so they work with each other, and not next to one another.
 
 ---
 
 ## 3. Process
 
-*In 5–6 sentences: How did the project develop? What worked the way you expected, and what didn't? If you were to continue, what would you do differently?*
+The project developed quite fast, being very fun. The laser engraving went extremely smooth, with little to no hiccups, however, the 3D printing was much trickier. Modeling correct measurements was difficult and trying to line up 3D models with laser cut wood was way harder than I had expected. If I were to do this project again, I would print the model already with a stand and then put the wood over-top. I would also choose to use a caliper when taking measurements (which I did not do).
 
 ---
 
 ## 4. Meaning
 
-*In 3–4 sentences: What does this project mean to you? Why did you choose this subject or direction? What do you want someone who experiences it to take away?*
+This project is like the lovechild for everything I love. I chose this direction kind of on a whim as it just came to me one day, however, I do not regret a thing. It makes me laugh every time I see it. I would want someone to look and it and laugh, seeing how silly it is. But also to consider the fact that its not improbable, and can be interpreted as a homage to what's to come in the future of our world. Robots.
 
 ---
 
 ## 5. AI Use
 
-*In 1–3 sentences: Did you use any AI tools while building or documenting this project? If so, how?*
-
-> **Examples:**
-> - "Used Claude to help debug the p5.js portion of the sketch."
-> - "Used ChatGPT to generate placeholder text while I was testing the layout, then replaced it with my own writing."
-> - "Used a local Ollama model to brainstorm project directions early on — kept some ideas, discarded others."
-> - "Used Claude to format this reflection as Markdown."
-> - "Did not use AI tools for this project."
-
-This section does not affect your grade — it's a documentation habit.
-
----
-
-> **Total target: ~500 words across sections 1–4.**
+The only time I used AI was to ask how to make the base as laser engraving a connect/glue-less structure was hard, where I was directed to "boxes.py".
