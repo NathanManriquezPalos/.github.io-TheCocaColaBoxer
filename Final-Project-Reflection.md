@@ -1,7 +1,9 @@
 # Final Project Reflection
 
 **Name:** Nathan Manriquez Palos
+
 **Project title:** The Coca-Cola Boxer
+
 **Skills combined:** 3D Modeling/Printing + Laser Engraving
 
 ---
