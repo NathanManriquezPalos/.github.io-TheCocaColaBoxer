@@ -1,15 +1,15 @@
 # Final Project Reflection
 
-**Name:** ___________________________
-**Project title:** ___________________________
+**Name:** Nathan Manriquez Palos
+**Project title:** The Coca-Cola Boxer
 **GitHub repo URL:** ___________________________
-**Skills combined:** ___________________________ + ___________________________
+**Skills combined:** 3D Modeling/Printing + Laser Engraving
 
 ---
 
 ## 1. What I Made
 
-*In 2–3 sentences: What is your project? What does it do, and how do you experience it?*
+My project is a custom figurine of a Coca-Cola bottle boxer. He stands in a ring, titled: "Coca-Cola MK.1" and can be fitted in a victory pose. The reason I made it is that it is the summation of all my favorite things--robots, soda, and boxing. 
 
 ---
 
